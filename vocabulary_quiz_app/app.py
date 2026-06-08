@@ -49,6 +49,7 @@ class VocabularyQuizApp:
         self.current = draw_word(self.words, self.rng)
         self.word_var.set(self.current.term)
         self.answer_entry.delete(0, tk.END)
+        self.feedback_var.set("")
         self.checked = False
         self.check_button.state(["!disabled"])
         self.answer_entry.focus()
@@ -66,4 +67,5 @@ class VocabularyQuizApp:
             self.total += 1
             self.feedback_var.set(f"오답입니다. {self.current.term} : {self.current.meaning}")
         self.score_var.set(f"정답: {self.score}  |  오답: {self.total}")
+        self.check_button.state(["disabled"])
         self.next_word()
