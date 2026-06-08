@@ -68,7 +68,7 @@ class VocabularyQuizApp:
             self.feedback_var.set("정답입니다!")
         else:
             self.total += 1
-            self.feedback_var.set(f"오답입니다. 정답: {self.current.meaning}")
+            self.feedback_var.set(f"오답입니다. {self.current.term} : {self.current.meaning}")
         self.score_var.set(f"정답: {self.score}  |  오답: {self.total}")
         self.check_button.state(["disabled"])
         self.next_word()
