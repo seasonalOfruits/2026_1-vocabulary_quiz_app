@@ -37,11 +37,8 @@ class VocabularyQuizApp:
 
         buttons = ttk.Frame(root)
         buttons.pack(pady=6)
-        self.check_button = ttk.Button(buttons, text="채점", command=self.check_current)
+        self.check_button = ttk.Button(buttons, text="확인", command=self.check_current)
         self.check_button.pack(side=tk.LEFT, padx=6)
-        ttk.Button(buttons, text="다음", command=self.next_word).pack(
-            side=tk.LEFT, padx=6
-        )
 
         ttk.Label(root, textvariable=self.feedback_var).pack(pady=8)
         ttk.Label(root, textvariable=self.score_var).pack()
